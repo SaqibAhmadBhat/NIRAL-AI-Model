@@ -1,0 +1,109 @@
+2026-04-18 00:44:04,131  Device: mps | PyTorch: 2.11.0
+2026-04-18 00:44:04,382  Classes: 51 | Train samples: 93750 | Val samples: 20086
+2026-04-18 00:44:04,382  Batch size: 16
+2026-04-18 00:44:04,453  Loaded final_sign_model.pth | missing=2 keys | unexpected=0 keys
+2026-04-18 00:44:36,180    Epoch 1/30  Step 50/5859  Loss 3.8109
+2026-04-18 00:44:46,485    Epoch 1/30  Step 100/5859  Loss 3.7072
+2026-04-18 00:44:56,886    Epoch 1/30  Step 150/5859  Loss 3.6244
+2026-04-18 00:45:07,358    Epoch 1/30  Step 200/5859  Loss 3.5445
+2026-04-18 00:45:17,659    Epoch 1/30  Step 250/5859  Loss 3.4828
+2026-04-18 00:45:27,985    Epoch 1/30  Step 300/5859  Loss 3.4217
+2026-04-18 00:45:38,150    Epoch 1/30  Step 350/5859  Loss 3.3560
+2026-04-18 00:45:48,444    Epoch 1/30  Step 400/5859  Loss 3.2902
+2026-04-18 00:45:58,452    Epoch 1/30  Step 450/5859  Loss 3.2253
+2026-04-18 00:46:08,519    Epoch 1/30  Step 500/5859  Loss 3.1607
+2026-04-18 00:46:19,459    Epoch 1/30  Step 550/5859  Loss 3.0999
+2026-04-18 00:46:31,003    Epoch 1/30  Step 600/5859  Loss 3.0391
+2026-04-18 00:46:41,292    Epoch 1/30  Step 650/5859  Loss 2.9837
+2026-04-18 00:46:51,668    Epoch 1/30  Step 700/5859  Loss 2.9243
+2026-04-18 00:47:02,589    Epoch 1/30  Step 750/5859  Loss 2.8717
+2026-04-18 00:47:13,282    Epoch 1/30  Step 800/5859  Loss 2.8230
+2026-04-18 00:47:23,570    Epoch 1/30  Step 850/5859  Loss 2.7750
+2026-04-18 00:47:33,941    Epoch 1/30  Step 900/5859  Loss 2.7231
+2026-04-18 00:47:44,895    Epoch 1/30  Step 950/5859  Loss 2.6798
+2026-04-18 00:47:55,936    Epoch 1/30  Step 1000/5859  Loss 2.6353
+2026-04-18 00:48:07,308    Epoch 1/30  Step 1050/5859  Loss 2.5909
+2026-04-18 00:48:17,835    Epoch 1/30  Step 1100/5859  Loss 2.5510
+2026-04-18 00:48:30,106    Epoch 1/30  Step 1150/5859  Loss 2.5117
+2026-04-18 00:48:41,734    Epoch 1/30  Step 1200/5859  Loss 2.4740
+2026-04-18 00:48:52,210    Epoch 1/30  Step 1250/5859  Loss 2.4374
+2026-04-18 00:49:02,616    Epoch 1/30  Step 1300/5859  Loss 2.4025
+2026-04-18 00:49:12,953    Epoch 1/30  Step 1350/5859  Loss 2.3688
+2026-04-18 00:49:23,299    Epoch 1/30  Step 1400/5859  Loss 2.3354
+2026-04-18 00:49:33,897    Epoch 1/30  Step 1450/5859  Loss 2.3042
+2026-04-18 00:49:44,692    Epoch 1/30  Step 1500/5859  Loss 2.2753
+2026-04-18 00:49:54,745    Epoch 1/30  Step 1550/5859  Loss 2.2458
+2026-04-18 00:50:04,946    Epoch 1/30  Step 1600/5859  Loss 2.2194
+2026-04-18 00:50:14,948    Epoch 1/30  Step 1650/5859  Loss 2.1926
+2026-04-18 00:50:25,194    Epoch 1/30  Step 1700/5859  Loss 2.1676
+2026-04-18 00:50:35,161    Epoch 1/30  Step 1750/5859  Loss 2.1441
+2026-04-18 00:50:45,157    Epoch 1/30  Step 1800/5859  Loss 2.1209
+2026-04-18 00:50:55,482    Epoch 1/30  Step 1850/5859  Loss 2.0978
+2026-04-18 00:51:05,828    Epoch 1/30  Step 1900/5859  Loss 2.0750
+2026-04-18 00:51:16,316    Epoch 1/30  Step 1950/5859  Loss 2.0531
+2026-04-18 00:51:26,543    Epoch 1/30  Step 2000/5859  Loss 2.0322
+2026-04-18 00:51:36,840    Epoch 1/30  Step 2050/5859  Loss 2.0120
+2026-04-18 00:51:47,273    Epoch 1/30  Step 2100/5859  Loss 1.9922
+2026-04-18 00:51:58,193    Epoch 1/30  Step 2150/5859  Loss 1.9729
+2026-04-18 00:52:08,669    Epoch 1/30  Step 2200/5859  Loss 1.9547
+2026-04-18 00:52:19,393    Epoch 1/30  Step 2250/5859  Loss 1.9372
+Device: mps  |  PyTorch: 2.11.0  |  Batch: 64
+Classes: 51  |  Train: 93750  |  Val: 20086
+Loaded final_sign_model.pth  (2 head keys re-initialised)
+
+───────────────────────────────────────────────────────
+  Starting 30-epoch training on MPS
+───────────────────────────────────────────────────────
+
+Epoch 1 Val Acc 94.98%  |  LR 3.00e-04  |  1071s
+  ★  New best → best_sign_model.pth  (94.98%)
+
+Epoch 2 Val Acc 97.64%  |  LR 2.99e-04  |  1079s
+  ★  New best → best_sign_model.pth  (97.64%)
+
+Epoch 3 Val Acc 99.44%  |  LR 2.97e-04  |  1070s
+  ★  New best → best_sign_model.pth  (99.44%)
+
+Epoch 4 Val Acc 99.50%  |  LR 2.93e-04  |  955s
+  ★  New best → best_sign_model.pth  (99.50%)
+
+Epoch 5 Val Acc 98.79%  |  LR 2.87e-04  |  949s
+Epoch 6 Val Acc 99.59%  |  LR 2.80e-04  |  949s
+  ★  New best → best_sign_model.pth  (99.59%)
+
+Epoch 7 Val Acc 99.92%  |  LR 2.71e-04  |  950s
+  ★  New best → best_sign_model.pth  (99.92%)
+
+Epoch 8 Val Acc 99.79%  |  LR 2.62e-04  |  951s
+Epoch 9 Val Acc 99.81%  |  LR 2.51e-04  |  953s
+Epoch 10 Val Acc 99.66%  |  LR 2.38e-04  |  957s
+Epoch 11 Val Acc 99.95%  |  LR 2.25e-04  |  957s
+  ★  New best → best_sign_model.pth  (99.95%)
+
+Epoch 12 Val Acc 99.98%  |  LR 2.11e-04  |  961s
+  ★  New best → best_sign_model.pth  (99.98%)
+
+Epoch 13 Val Acc 99.94%  |  LR 1.97e-04  |  962s
+Epoch 14 Val Acc 99.93%  |  LR 1.82e-04  |  957s
+Epoch 15 Val Acc 99.98%  |  LR 1.66e-04  |  639s
+Epoch 16 Val Acc 99.87%  |  LR 1.50e-04  |  567s
+Epoch 17 Val Acc 100.00%  |  LR 1.35e-04  |  564s
+  ★  New best → best_sign_model.pth  (100.00%)
+
+Epoch 18 Val Acc 99.99%  |  LR 1.19e-04  |  563s
+Epoch 19 Val Acc 100.00%  |  LR 1.04e-04  |  564s
+Epoch 20 Val Acc 99.99%  |  LR 8.97e-05  |  564s
+Epoch 21 Val Acc 100.00%  |  LR 7.58e-05  |  563s
+Epoch 22 Val Acc 99.98%  |  LR 6.26e-05  |  563s
+Epoch 23 Val Acc 100.00%  |  LR 5.05e-05  |  563s
+Epoch 24 Val Acc 99.98%  |  LR 3.94e-05  |  564s
+Epoch 25 Val Acc 100.00%  |  LR 2.96e-05  |  563s
+Epoch 26 Val Acc 100.00%  |  LR 2.10e-05  |  564s
+Epoch 27 Val Acc 100.00%  |  LR 1.39e-05  |  564s
+Epoch 28 Val Acc 100.00%  |  LR 8.32e-06  |  564s
+Epoch 29 Val Acc 100.00%  |  LR 4.27e-06  |  565s
+Epoch 30 Val Acc 100.00%  |  LR 1.82e-06  |  564s
+
+───────────────────────────────────────────────────────
+  Done.  Best Val Acc: 100.00%
+───────────────────────────────────────────────────────
